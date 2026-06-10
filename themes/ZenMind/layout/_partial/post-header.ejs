@@ -1,0 +1,8 @@
+<div class="post-header">
+    <a class="logo" href="<%- url_for() %>"><%= config.title %></a>
+    <ul class="nav">
+        <% var menu = site_menu(); for (var name in menu) { %>
+        <li><a href="<%- url_for(menu[name]) %>"><%= name %></a></li>
+        <% } %>
+    </ul>
+</div>

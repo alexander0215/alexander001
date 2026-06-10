@@ -1,0 +1,35 @@
+# ZenMind Theme Configuration
+# 一款 Hexo 简洁单栏主题，名来源于中文「静思」
+
+# 导航菜单
+menu:
+  Home: /
+  Archives: /archives
+  About: /about
+
+# 首页设置
+# 显示文章摘要（截取前N字符）
+excerpt_length: 200
+
+# 社交媒体链接（可选）
+social:
+  github: https://github.com
+  # twitter: https://twitter.com
+  # weibo: https://weibo.com
+
+# 页脚设置
+footer:
+  since: 2026
+  # 自定义页脚文字，支持 HTML
+  copyright: true
+
+# 代码高亮 (主题内置 highlightjs)
+highlight:
+  enable: true
+  line_number: true
+  theme: github
+
+# 文章目录 (Table of Contents)
+toc:
+  enable: true
+  max_depth: 3
